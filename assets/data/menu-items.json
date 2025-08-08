@@ -1,0 +1,471 @@
+{
+  "menuItems": [
+    {
+      "id": "premium-espresso",
+      "name": "Premium Espresso",
+      "category": "coffee",
+      "price": 3.50,
+      "description": "Rich, full-bodied espresso made from single-origin Ethiopian beans with notes of dark chocolate and bergamot",
+      "image": "assets/images/coffee/premium-espresso.jpg",
+      "nutrition": {
+        "calories": 15,
+        "caffeine": "95mg",
+        "totalFat": "0g",
+        "sodium": "5mg",
+        "totalCarbs": "3g",
+        "sugars": "0g",
+        "protein": "1g"
+      },
+      "ingredients": [
+        "Ethiopian Arabica coffee beans",
+        "Filtered water"
+      ],
+      "allergens": [],
+      "dietary": ["vegan", "gluten-free"],
+      "preparation": {
+        "method": "Espresso extraction",
+        "temperature": "92°C",
+        "extraction_time": "25-30 seconds",
+        "grind_size": "Fine"
+      },
+      "customizations": {
+        "sizes": ["Single", "Double"],
+        "milks": ["None"],
+        "sweeteners": ["None", "Sugar", "Stevia", "Honey", "Agave"]
+      },
+      "rating": 4.8,
+      "reviews": 127,
+      "badge": "popular"
+    },
+    {
+      "id": "caramel-latte",
+      "name": "Caramel Latte",
+      "category": "coffee",
+      "price": 4.25,
+      "description": "Smooth espresso with steamed milk and house-made salted caramel drizzle topped with foam art",
+      "image": "assets/images/coffee/caramel-latte.jpg",
+      "nutrition": {
+        "calories": 180,
+        "caffeine": "75mg",
+        "totalFat": "8g",
+        "sodium": "15mg",
+        "totalCarbs": "22g",
+        "sugars": "20g",
+        "protein": "6g"
+      },
+      "ingredients": [
+        "Ethiopian Arabica espresso",
+        "Steamed whole milk",
+        "House-made salted caramel syrup",
+        "Whipped cream"
+      ],
+      "allergens": ["dairy"],
+      "dietary": ["gluten-free"],
+      "preparation": {
+        "method": "Espresso with steamed milk",
+        "temperature": "65-70°C",
+        "extraction_time": "25-30 seconds",
+        "grind_size": "Fine"
+      },
+      "customizations": {
+        "sizes": ["Small (8oz)", "Medium (12oz)", "Large (16oz)"],
+        "milks": ["Whole", "2%", "Oat", "Almond", "Soy", "Coconut"],
+        "sweeteners": ["Caramel", "Sugar", "Stevia", "Honey", "Sugar-free Caramel"]
+      },
+      "rating": 4.6,
+      "reviews": 89,
+      "badge": null
+    },
+    {
+      "id": "cold-brew-original",
+      "name": "Original Cold Brew",
+      "category": "coffee",
+      "price": 3.75,
+      "description": "Smooth, low-acid cold brew steeped for 18 hours with Colombian beans for a naturally sweet finish",
+      "image": "assets/images/coffee/cold-brew.jpg",
+      "nutrition": {
+        "calories": 5,
+        "caffeine": "200mg",
+        "totalFat": "0g",
+        "sodium": "10mg",
+        "totalCarbs": "1g",
+        "sugars": "0g",
+        "protein": "1g"
+      },
+      "ingredients": [
+        "Colombian Arabica coffee beans",
+        "Filtered water"
+      ],
+      "allergens": [],
+      "dietary": ["vegan", "gluten-free", "sugar-free"],
+      "preparation": {
+        "method": "Cold extraction",
+        "temperature": "Room temperature",
+        "extraction_time": "18 hours",
+        "grind_size": "Coarse"
+      },
+      "customizations": {
+        "sizes": ["Medium (12oz)", "Large (16oz)", "XL (20oz)"],
+        "milks": ["None", "Oat", "Almond", "Soy", "Coconut", "Whole", "2%"],
+        "sweeteners": ["None", "Simple Syrup", "Vanilla", "Caramel"]
+      },
+      "rating": 4.7,
+      "reviews": 156,
+      "badge": null
+    },
+    {
+      "id": "matcha-latte",
+      "name": "Ceremonial Matcha Latte",
+      "category": "tea",
+      "price": 4.50,
+      "description": "Premium ceremonial grade matcha from Uji, Japan whisked with steamed milk and a touch of vanilla",
+      "image": "assets/images/coffee/matcha-latte.jpg",
+      "nutrition": {
+        "calories": 120,
+        "caffeine": "70mg",
+        "totalFat": "6g",
+        "sodium": "12mg",
+        "totalCarbs": "14g",
+        "sugars": "12g",
+        "protein": "5g"
+      },
+      "ingredients": [
+        "Ceremonial grade matcha powder",
+        "Steamed oat milk",
+        "Vanilla syrup",
+        "Coconut whipped cream"
+      ],
+      "allergens": [],
+      "dietary": ["vegan", "gluten-free"],
+      "preparation": {
+        "method": "Traditional whisking",
+        "temperature": "70-75°C",
+        "preparation_time": "3-4 minutes"
+      },
+      "customizations": {
+        "sizes": ["Small (8oz)", "Medium (12oz)", "Large (16oz)"],
+        "milks": ["Oat", "Almond", "Soy", "Coconut", "Whole", "2%"],
+        "sweeteners": ["Vanilla", "Honey", "Agave", "Sugar", "None"]
+      },
+      "rating": 4.5,
+      "reviews": 73,
+      "badge": "new"
+    },
+    {
+      "id": "butter-croissant",
+      "name": "Classic Butter Croissant",
+      "category": "pastries",
+      "price": 2.95,
+      "description": "Flaky, buttery pastry baked fresh every morning using traditional French lamination technique",
+      "image": "assets/images/food/croissant.jpg",
+      "nutrition": {
+        "calories": 270,
+        "caffeine": "0mg",
+        "totalFat": "16g",
+        "sodium": "380mg",
+        "totalCarbs": "28g",
+        "sugars": "4g",
+        "protein": "5g"
+      },
+      "ingredients": [
+        "French butter",
+        "Unbleached flour",
+        "Fresh yeast",
+        "Sea salt",
+        "Organic eggs",
+        "Whole milk"
+      ],
+      "allergens": ["gluten", "dairy", "eggs"],
+      "dietary": [],
+      "preparation": {
+        "method": "Traditional lamination",
+        "baking_temperature": "200°C",
+        "baking_time": "18-20 minutes",
+        "preparation_time": "3 days"
+      },
+      "customizations": {
+        "options": ["Plain", "Almond", "Chocolate", "Ham & Cheese"]
+      },
+      "rating": 4.4,
+      "reviews": 94,
+      "badge": null
+    },
+    {
+      "id": "avocado-toast",
+      "name": "Artisan Avocado Toast",
+      "category": "sandwiches",
+      "price": 7.50,
+      "description": "Smashed California avocado on sourdough with hemp seeds, microgreens, cherry tomatoes, and lime",
+      "image": "assets/images/food/avocado-toast.jpg",
+      "nutrition": {
+        "calories": 320,
+        "caffeine": "0mg",
+        "totalFat": "22g",
+        "sodium": "480mg",
+        "totalCarbs": "28g",
+        "sugars": "3g",
+        "protein": "8g"
+      },
+      "ingredients": [
+        "California avocado",
+        "Artisan sourdough bread",
+        "Hemp seeds",
+        "Microgreens",
+        "Cherry tomatoes",
+        "Lime",
+        "Sea salt",
+        "Extra virgin olive oil"
+      ],
+      "allergens": ["gluten"],
+      "dietary": ["vegan"],
+      "preparation": {
+        "method": "Fresh preparation",
+        "prep_time": "5 minutes"
+      },
+      "customizations": {
+        "add_ons": ["Poached Egg (+$2)", "Smoked Salmon (+$3)", "Feta Cheese (+$1.50)", "Everything Seasoning (+$0.50)"],
+        "bread_options": ["Sourdough", "Multigrain", "Gluten-free (+$1)"]
+      },
+      "rating": 4.6,
+      "reviews": 112,
+      "badge": null
+    },
+    {
+      "id": "chocolate-muffin",
+      "name": "Double Chocolate Muffin",
+      "category": "pastries",
+      "price": 3.25,
+      "description": "Rich chocolate muffin with Belgian dark chocolate chips and cocoa powder dusting",
+      "image": "assets/images/food/chocolate-muffin.jpg",
+      "nutrition": {
+        "calories": 380,
+        "caffeine": "25mg",
+        "totalFat": "18g",
+        "sodium": "320mg",
+        "totalCarbs": "52g",
+        "sugars": "32g",
+        "protein": "6g"
+      },
+      "ingredients": [
+        "Belgian dark chocolate",
+        "Unbleached flour",
+        "Organic eggs",
+        "Butter",
+        "Brown sugar",
+        "Vanilla extract",
+        "Baking powder",
+        "Cocoa powder"
+      ],
+      "allergens": ["gluten", "dairy", "eggs"],
+      "dietary": [],
+      "preparation": {
+        "method": "Traditional baking",
+        "baking_temperature": "190°C",
+        "baking_time": "22-25 minutes"
+      },
+      "customizations": {
+        "options": ["Regular", "Vegan (+$0.50)", "Gluten-free (+$1)", "Sugar-free (+$0.75)"]
+      },
+      "rating": 4.3,
+      "reviews": 67,
+      "badge": null
+    },
+    {
+      "id": "acai-bowl",
+      "name": "Tropical Acai Bowl",
+      "category": "smoothie-bowls",
+      "price": 8.75,
+      "description": "Organic acai blend topped with granola, fresh berries, coconut flakes, and honey drizzle",
+      "image": "assets/images/food/acai-bowl.jpg",
+      "nutrition": {
+        "calories": 420,
+        "caffeine": "0mg",
+        "totalFat": "14g",
+        "sodium": "45mg",
+        "totalCarbs": "72g",
+        "sugars": "38g",
+        "protein": "8g"
+      },
+      "ingredients": [
+        "Organic acai puree",
+        "Banana",
+        "Blueberries",
+        "Strawberries",
+        "House-made granola",
+        "Coconut flakes",
+        "Raw honey",
+        "Chia seeds"
+      ],
+      "allergens": ["nuts"],
+      "dietary": ["gluten-free", "organic"],
+      "preparation": {
+        "method": "Fresh blending",
+        "prep_time": "8 minutes"
+      },
+      "customizations": {
+        "toppings": ["Extra Berries (+$1)", "Almond Butter (+$1.50)", "Protein Powder (+$2)", "Bee Pollen (+$1)"],
+        "base_options": ["Acai", "Pitaya", "Green Smoothie"]
+      },
+      "rating": 4.7,
+      "reviews": 89,
+      "badge": "popular"
+    },
+    {
+      "id": "quinoa-salad",
+      "name": "Mediterranean Quinoa Salad",
+      "category": "salads",
+      "price": 9.25,
+      "description": "Tri-color quinoa with roasted vegetables, feta cheese, olives, and lemon-herb vinaigrette",
+      "image": "assets/images/food/quinoa-salad.jpg",
+      "nutrition": {
+        "calories": 380,
+        "caffeine": "0mg",
+        "totalFat": "16g",
+        "sodium": "520mg",
+        "totalCarbs": "48g",
+        "sugars": "8g",
+        "protein": "14g"
+      },
+      "ingredients": [
+        "Tri-color quinoa",
+        "Roasted bell peppers",
+        "Cherry tomatoes",
+        "Cucumber",
+        "Red onion",
+        "Kalamata olives",
+        "Feta cheese",
+        "Fresh herbs",
+        "Lemon vinaigrette"
+      ],
+      "allergens": ["dairy"],
+      "dietary": ["gluten-free"],
+      "preparation": {
+        "method": "Fresh preparation",
+        "prep_time": "12 minutes"
+      },
+      "customizations": {
+        "proteins": ["Grilled Chicken (+$3)", "Salmon (+$4)", "Tofu (+$2)", "None"],
+        "dressing": ["Lemon Herb", "Balsamic", "Tahini", "Olive Oil & Vinegar"]
+      },
+      "rating": 4.5,
+      "reviews": 76,
+      "badge": null
+    },
+    {
+      "id": "vanilla-latte",
+      "name": "Madagascar Vanilla Latte",
+      "category": "coffee",
+      "price": 4.00,
+      "description": "Espresso with steamed milk and pure Madagascar vanilla bean syrup, topped with microfoam art",
+      "image": "assets/images/coffee/vanilla-latte.jpg",
+      "nutrition": {
+        "calories": 150,
+        "caffeine": "75mg",
+        "totalFat": "6g",
+        "sodium": "12mg",
+        "totalCarbs": "18g",
+        "sugars": "16g",
+        "protein": "6g"
+      },
+      "ingredients": [
+        "Ethiopian Arabica espresso",
+        "Steamed milk",
+        "Madagascar vanilla bean syrup"
+      ],
+      "allergens": ["dairy"],
+      "dietary": ["gluten-free"],
+      "preparation": {
+        "method": "Espresso with steamed milk",
+        "temperature": "65-70°C",
+        "extraction_time": "25-30 seconds"
+      },
+      "customizations": {
+        "sizes": ["Small (8oz)", "Medium (12oz)", "Large (16oz)"],
+        "milks": ["Whole", "2%", "Oat", "Almond", "Soy", "Coconut"],
+        "sweetness": ["Regular", "Extra Sweet", "Half Sweet", "Sugar-free"]
+      },
+      "rating": 4.4,
+      "reviews": 101,
+      "badge": null
+    },
+    {
+      "id": "green-smoothie",
+      "name": "Detox Green Smoothie",
+      "category": "smoothies",
+      "price": 6.50,
+      "description": "Spinach, kale, green apple, cucumber, lime, ginger, and coconut water blend",
+      "image": "assets/images/food/green-smoothie.jpg",
+      "nutrition": {
+        "calories": 180,
+        "caffeine": "0mg",
+        "totalFat": "2g",
+        "sodium": "85mg",
+        "totalCarbs": "42g",
+        "sugars": "28g",
+        "protein": "4g"
+      },
+      "ingredients": [
+        "Fresh spinach",
+        "Kale",
+        "Green apple",
+        "Cucumber",
+        "Lime juice",
+        "Fresh ginger",
+        "Coconut water",
+        "Mint leaves"
+      ],
+      "allergens": [],
+      "dietary": ["vegan", "gluten-free", "organic"],
+      "preparation": {
+        "method": "High-speed blending",
+        "prep_time": "3 minutes"
+      },
+      "customizations": {
+        "add_ins": ["Protein Powder (+$2)", "Chia Seeds (+$1)", "Spirulina (+$1.50)", "Collagen (+$2)"],
+        "sweeteners": ["None", "Honey", "Agave", "Stevia", "Dates"]
+      },
+      "rating": 4.2,
+      "reviews": 54,
+      "badge": null
+    },
+    {
+      "id": "turkey-club",
+      "name": "Artisan Turkey Club",
+      "category": "sandwiches",
+      "price": 10.50,
+      "description": "House-roasted turkey, applewood bacon, lettuce, tomato, and herb aioli on sourdough",
+      "image": "assets/images/food/turkey-club.jpg",
+      "nutrition": {
+        "calories": 520,
+        "caffeine": "0mg",
+        "totalFat": "28g",
+        "sodium": "1180mg",
+        "totalCarbs": "42g",
+        "sugars": "6g",
+        "protein": "32g"
+      },
+      "ingredients": [
+        "House-roasted turkey breast",
+        "Applewood smoked bacon",
+        "Sourdough bread",
+        "Lettuce",
+        "Tomatoes",
+        "Herb aioli",
+        "Red onion"
+      ],
+      "allergens": ["gluten", "eggs"],
+      "dietary": [],
+      "preparation": {
+        "method": "Grilled to order",
+        "prep_time": "8 minutes"
+      },
+      "customizations": {
+        "bread": ["Sourdough", "Multigrain", "Ciabatta", "Gluten-free (+$1)"],
+        "add_ons": ["Avocado (+$2)", "Cheese (+$1.50)", "Extra Bacon (+$2)", "Sprouts (+$0.50)"]
+      },
+      "rating": 4.6,
+      "reviews": 143,
+      "badge": null
+    }
+  ]
+}

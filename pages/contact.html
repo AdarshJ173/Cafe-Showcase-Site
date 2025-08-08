@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Cafe Showcase</title>
+  <link rel="stylesheet" href="../assets/css/vendors/normalize.css" />
+  <link rel="stylesheet" href="../assets/css/vendors/pico.min.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/components/animations.css" />
+  <link rel="stylesheet" href="../assets/css/components/responsive.css" />
+</head>
+<body>
+  <a href="#main" class="skip-to-content">Skip to main content</a>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="../index.html" class="logo" aria-label="Cafe Showcase Home">
+          <svg class="logo-icon" viewBox="0 0 60 60" width="32" height="32" aria-hidden="true">
+            <circle cx="30" cy="30" r="28" fill="#8B4513" stroke="#D4764A" stroke-width="2" />
+            <path d="M20 25 Q30 15 40 25 Q35 35 30 30 Q25 35 20 25" fill="#F5F5DC" />
+          </svg>
+          <span class="logo-text">Cafe Showcase</span>
+        </a>
+      </div>
+
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="../index.html" role="menuitem" class="nav-link">Home</a></li>
+        <li role="none"><a href="menu.html" role="menuitem" class="nav-link">Menu</a></li>
+        <li role="none"><a href="about.html" role="menuitem" class="nav-link">About</a></li>
+        <li role="none"><a href="#" role="menuitem" class="nav-link active">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main" class="section-padding">
+    <div class="container">
+      <header class="section-header text-center">
+        <h1 class="section-title">Contact Us</h1>
+        <p class="section-subtitle">We'd love to hear from you</p>
+      </header>
+
+      <section class="contact-grid">
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="grid">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required placeholder="you@example.com" />
+            </label>
+          </div>
+          <label>
+            <span>Subject</span>
+            <input type="text" name="subject" required placeholder="How can we help?" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="Write your message..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" role="status" class="visually-hidden"></p>
+        </form>
+
+        <div class="contact-info">
+          <h2 class="feature-title">Visit Us</h2>
+          <p>123 Coffee Lane, Aroma City</p>
+          <p><strong>Hours:</strong> Mon–Fri 7:00–19:00, Sat–Sun 8:00–18:00</p>
+          <p><strong>Email:</strong> hello@cafeshowcase.test</p>
+          <p><strong>Phone:</strong> (555) 123-4567</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="copyright">© 2024 Cafe Showcase.</p>
+        <div class="footer-legal">
+          <a href="#" data-modal="privacy">Privacy Policy</a>
+          <a href="#" data-modal="terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-container" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-labelledby="modal-title" aria-describedby="modal-description">
+      <button class="modal-close" aria-label="Close modal">×</button>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/vendors/gsap.min.js"></script>
+  <script src="../assets/js/vendors/anime.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const form = e.currentTarget;
+      if (!window.CafeShowcase.validateForm(form)) {
+        const status = document.getElementById('form-status');
+        status.classList.remove('visually-hidden');
+        status.textContent = 'Please fill out all required fields.';
+        return;
+      }
+      // Simulate success
+      const status = document.getElementById('form-status');
+      status.classList.remove('visually-hidden');
+      status.textContent = 'Thanks! Your message has been sent.';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
+

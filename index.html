@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Coffee House - Artisanal coffee, fresh pastries, and exceptional dining experience in a cozy atmosphere.">
+    <meta name="keywords" content="coffee, cafe, espresso, pastries, artisanal, premium, coffee house">
+    <meta name="author" content="Cafe Showcase">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Cafe Showcase - Premium Coffee Experience">
+    <meta property="og:description" content="Discover our artisanal coffee collection and fresh pastries in a welcoming atmosphere.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cafeshowcase.com">
+    
+    <title>Cafe Showcase - Premium Coffee & Fresh Pastries</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="assets/css/vendors/pico.min.css" as="style">
+    <link rel="preload" href="assets/css/main.css" as="style">
+    <link rel="preload" href="assets/js/main.js" as="script">
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="assets/css/vendors/normalize.css">
+    <link rel="stylesheet" href="assets/css/vendors/pico.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components/animations.css">
+    <link rel="stylesheet" href="assets/css/components/menu.css">
+    <link rel="stylesheet" href="assets/css/components/responsive.css">
+    
+    <!-- Font Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="/" class="logo" aria-label="Cafe Showcase Home">
+                    <svg class="logo-icon" viewBox="0 0 60 60" width="40" height="40" aria-hidden="true">
+                        <circle cx="30" cy="30" r="28" fill="#8B4513" stroke="#D4764A" stroke-width="2"/>
+                        <path d="M20 25 Q30 15 40 25 Q35 35 30 30 Q25 35 20 25" fill="#F5F5DC"/>
+                        <circle cx="25" cy="28" r="2" fill="#8B4513"/>
+                        <circle cx="35" cy="28" r="2" fill="#8B4513"/>
+                    </svg>
+                    <span class="logo-text">Cafe Showcase</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" role="menubar">
+                <li role="none">
+                    <a href="#home" role="menuitem" class="nav-link active">Home</a>
+                </li>
+                <li role="none">
+                    <a href="pages/menu.html" role="menuitem" class="nav-link">Menu</a>
+                </li>
+                <li role="none">
+                    <a href="pages/about.html" role="menuitem" class="nav-link">About</a>
+                </li>
+                <li role="none">
+                    <a href="pages/contact.html" role="menuitem" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero parallax-container" id="home" aria-label="Welcome section">
+            <div class="parallax-layer parallax-back">
+                <div class="coffee-beans-animation" aria-hidden="true"></div>
+            </div>
+            
+            <div class="parallax-layer parallax-base">
+                <div class="hero-overlay"></div>
+                <div class="hero-content container">
+                    <div class="hero-text">
+                        <h1 class="hero-title animate-fade-up">
+                            <span class="hero-title-line">Artisanal</span>
+                            <span class="hero-title-line hero-title-accent">Coffee</span>
+                            <span class="hero-title-line">Experience</span>
+                        </h1>
+                        
+                        <p class="hero-description animate-fade-up-delay">
+                            Discover premium single-origin coffee beans, expertly roasted and brewed to perfection.
+                            From farm to cup, we obsess over every detail for unmatched flavor and aroma.
+                        </p>
+                        
+                        <div class="hero-badges animate-fade-up-delay-2">
+                            <span class="hero-badge">Direct Trade</span>
+                            <span class="hero-badge">Small Batch</span>
+                            <span class="hero-badge">Barista Crafted</span>
+                            <span class="hero-badge">Sustainable</span>
+                        </div>
+                        
+                        <div class="hero-actions animate-fade-up-delay-2">
+                            <a href="pages/menu.html" class="btn btn-primary btn-large" role="button">
+                                Explore Our Menu
+                                <span class="btn-icon" aria-hidden="true">→</span>
+                            </a>
+                            <a href="pages/about.html" class="btn btn-secondary btn-large" role="button">
+                                Our Story
+                            </a>
+                        </div>
+                        
+                        <div class="hero-social-proof">
+                            <div class="stars" aria-label="Rated 4.8 out of 5 by customers">★★★★★</div>
+                            <span>4.8/5 • Loved by 1,000+ coffee lovers</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-visual">
+                        <img class="hero-image" alt="Pouring coffee into a ceramic cup"
+                             src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1280&auto=format&fit=crop"
+                             srcset="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=640 640w,
+                                     https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1280 1280w"
+                             sizes="(max-width: 768px) 100vw, 50vw" loading="eager" />
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator animate-bounce" aria-hidden="true">
+                <span class="scroll-text">Scroll to explore</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="stats-section section-padding" aria-label="Cafe statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item animate-counter">
+                        <span class="stat-number" data-target="25">0</span>
+                        <span class="stat-label">Coffee Varieties</span>
+                    </div>
+                    <div class="stat-item animate-counter">
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-item animate-counter">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Years of Excellence</span>
+                    </div>
+                    <div class="stat-item animate-counter">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">Fresh Pastries Daily</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Menu Preview -->
+        <section class="featured-menu section-padding" aria-label="Featured menu items">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title animate-fade-up">Our Signature Offerings</h2>
+                    <p class="section-subtitle animate-fade-up-delay">
+                        Carefully crafted beverages and freshly baked goods that define our passion for excellence
+                    </p>
+                </div>
+                
+                <div class="menu-preview-grid">
+                    <!-- Coffee Items -->
+                    <article class="menu-preview-item animate-scale-up" data-category="coffee">
+                        <div class="item-image-container">
+                            <img src="https://images.unsplash.com/photo-1503481766315-7a586b20f66b?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Premium Espresso in ceramic cup" 
+                                 class="item-image"
+                                 loading="lazy">
+                            <div class="item-overlay">
+                                <button class="btn btn-sm btn-secondary quick-view-btn" 
+                                        data-item-id="premium-espresso"
+                                        aria-label="Quick view Premium Espresso details">
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-header">
+                                <h3 class="item-name">Premium Espresso</h3>
+                                <span class="item-price">$3.50</span>
+                            </div>
+                            <p class="item-description">
+                                Rich, full-bodied espresso made from single-origin Ethiopian beans
+                            </p>
+                            <div class="item-rating" aria-label="5 out of 5 stars">
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-preview-item animate-scale-up" data-category="coffee">
+                        <div class="item-image-container">
+                            <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Caramel Latte with foam art" 
+                                 class="item-image"
+                                 loading="lazy">
+                            <div class="item-overlay">
+                                <button class="btn btn-sm btn-secondary quick-view-btn" 
+                                        data-item-id="caramel-latte"
+                                        aria-label="Quick view Caramel Latte details">
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-header">
+                                <h3 class="item-name">Caramel Latte</h3>
+                                <span class="item-price">$4.25</span>
+                            </div>
+                            <p class="item-description">
+                                Smooth espresso with steamed milk and house-made caramel drizzle
+                            </p>
+                            <div class="item-rating" aria-label="5 out of 5 stars">
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Food Items -->
+                    <article class="menu-preview-item animate-scale-up" data-category="pastries">
+                        <div class="item-image-container">
+                            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Fresh buttery croissant" 
+                                 class="item-image"
+                                 loading="lazy">
+                            <div class="item-overlay">
+                                <button class="btn btn-sm btn-secondary quick-view-btn" 
+                                        data-item-id="butter-croissant"
+                                        aria-label="Quick view Butter Croissant details">
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-header">
+                                <h3 class="item-name">Butter Croissant</h3>
+                                <span class="item-price">$2.95</span>
+                            </div>
+                            <p class="item-description">
+                                Flaky, buttery pastry baked fresh every morning with French technique
+                            </p>
+                            <div class="item-rating" aria-label="4 out of 5 stars">
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star" aria-hidden="true">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-preview-item animate-scale-up" data-category="sandwiches">
+                        <div class="item-image-container">
+                            <img src="https://images.unsplash.com/photo-1541516160071-7c3b1476a7d5?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Avocado toast with seeds and herbs" 
+                                 class="item-image"
+                                 loading="lazy">
+                            <div class="item-overlay">
+                                <button class="btn btn-sm btn-secondary quick-view-btn" 
+                                        data-item-id="avocado-toast"
+                                        aria-label="Quick view Avocado Toast details">
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <div class="item-header">
+                                <h3 class="item-name">Artisan Avocado Toast</h3>
+                                <span class="item-price">$7.50</span>
+                            </div>
+                            <p class="item-description">
+                                Smashed avocado on sourdough with hemp seeds, microgreens, and lime
+                            </p>
+                            <div class="item-rating" aria-label="5 out of 5 stars">
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                                <span class="star filled" aria-hidden="true">★</span>
+                            </div>
+                            <div class="item-badges">
+                                <span class="badge badge-vegan">Vegan</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="text-center section-action">
+                    <a href="pages/menu.html" class="btn btn-primary btn-large">
+                        View Complete Menu
+                        <span class="btn-icon" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section class="about-preview section-padding bg-cream" aria-label="About our cafe">
+            <div class="container">
+                <div class="about-content-grid">
+                    <div class="about-text">
+                        <h2 class="section-title animate-fade-up">Crafting Excellence Since 2019</h2>
+                        <p class="about-description animate-fade-up-delay">
+                            Our journey began with a simple mission: to create the perfect coffee experience.
+                            We source our beans directly from sustainable farms, roast them in small batches,
+                            and brew each cup with passion and precision.
+                        </p>
+                        <div class="about-features">
+                            <div class="feature-item animate-fade-up-delay-2">
+                                <div class="feature-icon" aria-hidden="true">🌱</div>
+                                <div class="feature-content">
+                                    <h3 class="feature-title">Sustainable Sourcing</h3>
+                                    <p class="feature-description">Direct trade partnerships with coffee farmers</p>
+                                </div>
+                            </div>
+                            <div class="feature-item animate-fade-up-delay-3">
+                                <div class="feature-icon" aria-hidden="true">🔥</div>
+                                <div class="feature-content">
+                                    <h3 class="feature-title">Small Batch Roasting</h3>
+                                    <p class="feature-description">Fresh roasted coffee beans every week</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="pages/about.html" class="btn btn-outline btn-large">Learn Our Story</a>
+                    </div>
+                    <div class="about-visual">
+                        <div class="about-photo-grid">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="Coffee beans" loading="lazy">
+                            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=800&auto=format&fit=crop" alt="Barista pouring milk" loading="lazy">
+                            <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=800&auto=format&fit=crop" alt="Fresh croissants" loading="lazy">
+                            <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=800&auto=format&fit=crop" alt="Cozy cafe interior" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Featured Categories -->
+        <section class="categories section-padding" aria-label="Featured categories">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Explore by Category</h2>
+                    <p class="section-subtitle">From bold espresso to fresh bakes—find your next favorite.</p>
+                </div>
+                <div class="category-grid">
+                    <a class="category-card" href="pages/menu.html#coffee" aria-label="Browse coffee">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" alt="Coffee" loading="lazy">
+                        <span class="category-label">Coffee</span>
+                    </a>
+                    <a class="category-card" href="pages/menu.html#pastries" aria-label="Browse pastries">
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=800&auto=format&fit=crop" alt="Pastries" loading="lazy">
+                        <span class="category-label">Pastries</span>
+                    </a>
+                    <a class="category-card" href="pages/menu.html#sandwiches" aria-label="Browse sandwiches">
+                        <img src="https://images.unsplash.com/photo-1548946526-f69e2424cf45?q=80&w=800&auto=format&fit=crop" alt="Sandwiches" loading="lazy">
+                        <span class="category-label">Sandwiches</span>
+                    </a>
+                    <a class="category-card" href="pages/menu.html#smoothies" aria-label="Browse smoothies">
+                        <img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?q=80&w=800&auto=format&fit=crop" alt="Smoothies" loading="lazy">
+                        <span class="category-label">Smoothies</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding bg-cream" aria-label="What our customers say">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Loved by Our Community</h2>
+                    <p class="section-subtitle">Real reviews from people who start their day with us.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial">
+                        <p>“The espresso is consistently perfect—rich crema and balanced flavor. My daily stop!”</p>
+                        <footer>— Alex R.</footer>
+                    </blockquote>
+                    <blockquote class="testimonial">
+                        <p>“Croissants that rival Paris. Flaky, buttery, and still warm in the morning.”</p>
+                        <footer>— Priya S.</footer>
+                    </blockquote>
+                    <blockquote class="testimonial">
+                        <p>“Friendly baristas and a cozy vibe. Their caramel latte is my comfort drink.”</p>
+                        <footer>— Mateo G.</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery section-padding" aria-label="Cafe gallery">
+            <div class="container">
+                <div class="gallery-grid">
+                    <img src="https://images.unsplash.com/photo-1528697203043-733bfdca9b87?q=80&w=800&auto=format&fit=crop" alt="Cafe interior" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1533777324565-a040eb52fac1?q=80&w=800&auto=format&fit=crop" alt="Latte art" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=800&auto=format&fit=crop" alt="Coffee beans" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop" alt="Pastry display" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop" alt="Outdoor seating" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="Beans close-up" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-footer">
+                        <svg class="logo-icon" viewBox="0 0 60 60" width="32" height="32" aria-hidden="true">
+                            <circle cx="30" cy="30" r="28" fill="#F5F5DC" stroke="#D4764A" stroke-width="2"/>
+                            <path d="M20 25 Q30 15 40 25 Q35 35 30 30 Q25 35 20 25" fill="#8B4513"/>
+                            <circle cx="25" cy="28" r="2" fill="#F5F5DC"/>
+                            <circle cx="35" cy="28" r="2" fill="#F5F5DC"/>
+                        </svg>
+                        <span class="logo-text">Cafe Showcase</span>
+                    </div>
+                    <p class="footer-description">
+                        Premium coffee experience with artisanal quality and sustainable practices.
+                    </p>
+                </div>
+                
+                <nav class="footer-links" aria-label="Footer navigation">
+                    <div class="footer-section">
+                        <h3 class="footer-title">Menu</h3>
+                        <ul class="footer-list">
+                            <li><a href="pages/menu.html#coffee">Coffee</a></li>
+                            <li><a href="pages/menu.html#pastries">Pastries</a></li>
+                            <li><a href="pages/menu.html#sandwiches">Sandwiches</a></li>
+                            <li><a href="pages/menu.html#desserts">Desserts</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h3 class="footer-title">Info</h3>
+                        <ul class="footer-list">
+                            <li><a href="pages/about.html">About Us</a></li>
+                            <li><a href="pages/contact.html">Contact</a></li>
+                            <li><a href="#" data-modal="hours">Hours</a></li>
+                            <li><a href="#" data-modal="nutrition">Nutrition Info</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h3 class="footer-title">Connect</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Follow us on Instagram">
+                                <span class="social-icon">📷</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Follow us on Facebook">
+                                <span class="social-icon">📘</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Follow us on Twitter">
+                                <span class="social-icon">🐦</span>
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 Cafe Showcase. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-modal="privacy">Privacy Policy</a>
+                    <a href="#" data-modal="terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Container for Quick Views and Info -->
+    <div id="modal-container" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-labelledby="modal-title" aria-describedby="modal-description">
+            <button class="modal-close" aria-label="Close modal">×</button>
+            <div class="modal-body">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Dependencies -->
+    <script src="assets/js/vendors/gsap.min.js"></script>
+    <script src="assets/js/vendors/anime.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/components/animations.js"></script>
+    <script src="assets/js/components/menu-interactions.js"></script>
+    <script src="assets/js/components/product-details.js"></script>
+</body>
+</html>

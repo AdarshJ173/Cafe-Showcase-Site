@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu - Cafe Showcase</title>
+  <link rel="stylesheet" href="../assets/css/vendors/normalize.css" />
+  <link rel="stylesheet" href="../assets/css/vendors/pico.min.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/components/animations.css" />
+  <link rel="stylesheet" href="../assets/css/components/menu.css" />
+  <link rel="stylesheet" href="../assets/css/components/responsive.css" />
+</head>
+<body>
+  <a href="#main" class="skip-to-content">Skip to main content</a>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="../index.html" class="logo" aria-label="Cafe Showcase Home">
+          <svg class="logo-icon" viewBox="0 0 60 60" width="32" height="32" aria-hidden="true">
+            <circle cx="30" cy="30" r="28" fill="#8B4513" stroke="#D4764A" stroke-width="2" />
+            <path d="M20 25 Q30 15 40 25 Q35 35 30 30 Q25 35 20 25" fill="#F5F5DC" />
+          </svg>
+          <span class="logo-text">Cafe Showcase</span>
+        </a>
+      </div>
+
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="../index.html" role="menuitem" class="nav-link">Home</a></li>
+        <li role="none"><a href="#" role="menuitem" class="nav-link active">Menu</a></li>
+        <li role="none"><a href="about.html" role="menuitem" class="nav-link">About</a></li>
+        <li role="none"><a href="contact.html" role="menuitem" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main" class="section-padding">
+    <div class="container">
+      <header class="section-header text-center">
+        <h1 class="section-title">Our Menu</h1>
+        <p class="section-subtitle">Explore our selection of handcrafted beverages and freshly prepared food.</p>
+      </header>
+
+      <section aria-label="Menu filters and search" class="menu-controls">
+        <div class="menu-search">
+          <div class="search-container" role="search">
+            <input id="menu-search" class="search-input" type="search" placeholder="Search menu items..." aria-label="Search menu items" />
+            <span class="search-icon" aria-hidden="true">🔎</span>
+            <button id="clear-search" class="search-clear" aria-label="Clear search">×</button>
+          </div>
+        </div>
+
+        <div class="menu-filters" role="tablist" aria-label="Category filters">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="coffee" role="tab">Coffee</button>
+          <button class="filter-btn" data-filter="tea" role="tab">Tea</button>
+          <button class="filter-btn" data-filter="smoothies" role="tab">Smoothies</button>
+          <button class="filter-btn" data-filter="smoothie-bowls" role="tab">Smoothie Bowls</button>
+          <button class="filter-btn" data-filter="pastries" role="tab">Pastries</button>
+          <button class="filter-btn" data-filter="sandwiches" role="tab">Sandwiches</button>
+          <button class="filter-btn" data-filter="salads" role="tab">Salads</button>
+        </div>
+
+        <div class="dietary-filters" aria-label="Dietary filters">
+          <label class="dietary-filter" for="filter-vegan">
+            <input id="filter-vegan" class="dietary-checkbox" type="checkbox" value="vegan" />
+            Vegan
+          </label>
+          <label class="dietary-filter" for="filter-gluten-free">
+            <input id="filter-gluten-free" class="dietary-checkbox" type="checkbox" value="gluten-free" />
+            Gluten-Free
+          </label>
+          <label class="dietary-filter" for="filter-sugar-free">
+            <input id="filter-sugar-free" class="dietary-checkbox" type="checkbox" value="sugar-free" />
+            Sugar-Free
+          </label>
+          <label class="dietary-filter" for="filter-organic">
+            <input id="filter-organic" class="dietary-checkbox" type="checkbox" value="organic" />
+            Organic
+          </label>
+        </div>
+
+        <div class="results-info">
+          <div id="results-count" class="results-count" aria-live="polite">Loading menu...</div>
+          <div class="sort-options">
+            <label for="sort-select">Sort:</label>
+            <select id="sort-select" class="sort-select" aria-label="Sort items">
+              <option value="default">Default</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Rating</option>
+              <option value="name-asc">Name A-Z</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu-grid" class="menu-grid" aria-live="polite" aria-busy="true">
+        <!-- Items will be rendered here -->
+      </section>
+
+      <div id="no-results" class="no-results" hidden>
+        <div class="no-results-icon" aria-hidden="true">☕</div>
+        <h3 class="no-results-title">No items match your filters</h3>
+        <p class="no-results-message">Try adjusting your filters or search terms.</p>
+        <button id="clear-filters" class="clear-filters-btn">Clear filters</button>
+      </div>
+
+      <div class="menu-pagination" id="menu-pagination" hidden>
+        <button class="pagination-btn" id="prev-page" aria-label="Previous page" disabled>‹</button>
+        <span class="pagination-info" id="pagination-info">Page 1 of 1</span>
+        <button class="pagination-btn" id="next-page" aria-label="Next page" disabled>›</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="copyright">© 2024 Cafe Showcase.</p>
+        <div class="footer-legal">
+          <a href="#" data-modal="privacy">Privacy Policy</a>
+          <a href="#" data-modal="terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-container" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-labelledby="modal-title" aria-describedby="modal-description">
+      <button class="modal-close" aria-label="Close modal">×</button>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/vendors/gsap.min.js"></script>
+  <script src="../assets/js/vendors/anime.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/components/animations.js"></script>
+  <script src="../assets/js/components/product-details.js"></script>
+  <script src="../assets/js/components/menu-interactions.js"></script>
+</body>
+</html>
+

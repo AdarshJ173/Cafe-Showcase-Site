@@ -1,0 +1,563 @@
+/* ===============================
+   CAFE SHOWCASE - RESPONSIVE DESIGN
+   =============================== */
+
+/* Mobile First Breakpoints */
+:root {
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 576px;   /* Small tablets */
+  --breakpoint-md: 768px;   /* Large tablets */
+  --breakpoint-lg: 1024px;  /* Desktop */
+  --breakpoint-xl: 1200px;  /* Large Desktop */
+  --breakpoint-2xl: 1440px; /* Extra Large Desktop */
+}
+
+/* Base Mobile Styles (320px and up) */
+/* Already defined in main.css - Mobile First approach */
+
+/* Small Mobile Adjustments (up to 480px) */
+@media (max-width: 30rem) {
+  .container {
+    --container-padding: var(--spacing-sm);
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .hero-actions {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  .btn-large {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+  }
+  
+  .stat-number {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .menu-preview-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+}
+
+/* Small Tablets (576px and up) */
+@media (min-width: 36rem) {
+  .container {
+    --container-padding: var(--spacing-lg);
+  }
+  
+  .nav-menu {
+    gap: var(--spacing-lg);
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: var(--spacing-3xl);
+  }
+  
+  .hero-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+  }
+  
+  .menu-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .about-content-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-3xl);
+    text-align: center;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
+    text-align: center;
+  }
+  
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+}
+
+/* Large Tablets (768px and up) */
+@media (min-width: 48rem) {
+  .navbar {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-5xl);
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+    gap: var(--spacing-4xl);
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .menu-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .about-content-grid {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr 2fr;
+    text-align: left;
+  }
+  
+  .footer-links {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  /* Show desktop navigation */
+  .nav-menu {
+    display: flex;
+  }
+  
+  .nav-toggle {
+    display: none;
+  }
+}
+
+/* Desktop (1024px and up) */
+@media (min-width: 64rem) {
+  .hero-title {
+    font-size: var(--font-size-6xl);
+  }
+  
+  .hero-description {
+    font-size: var(--font-size-xl);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .section-subtitle {
+    font-size: var(--font-size-xl);
+  }
+  
+  .menu-preview-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .stats-grid {
+    gap: var(--spacing-3xl);
+  }
+  
+  /* Enhanced hover effects on desktop */
+  .menu-preview-item {
+    transition: all var(--transition-base);
+  }
+  
+  .menu-preview-item:hover {
+    transform: translateY(-8px) rotateY(5deg);
+  }
+}
+
+/* Large Desktop (1200px and up) */
+@media (min-width: 75rem) {
+  .container {
+    max-width: var(--container-max-width);
+  }
+  
+  .section-padding {
+    padding: var(--spacing-5xl) 0;
+  }
+  
+  .hero {
+    min-height: 100vh;
+  }
+  
+  .coffee-steam-container {
+    height: 500px;
+  }
+  
+  .coffee-cup-3d {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+/* Extra Large Desktop (1440px and up) */
+@media (min-width: 90rem) {
+  .hero-title {
+    font-size: 4.5rem;
+  }
+  
+  .section-title {
+    font-size: var(--font-size-5xl);
+  }
+  
+  .menu-preview-grid {
+    gap: var(--spacing-3xl);
+  }
+}
+
+/* Mobile Navigation Styles */
+@media (max-width: 47.9375rem) {
+  .nav-menu {
+    position: fixed;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--color-background);
+    flex-direction: column;
+    padding: var(--spacing-2xl);
+    gap: var(--spacing-lg);
+    box-shadow: var(--shadow-2xl);
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-base);
+    z-index: 999;
+  }
+  
+  .nav-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .nav-toggle {
+    display: flex;
+  }
+  
+  .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+  }
+  
+  .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+  
+  .nav-link {
+    font-size: var(--font-size-lg);
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+  }
+  
+  .nav-link:last-child {
+    border-bottom: none;
+  }
+}
+
+/* Tablet Landscape Specific */
+@media (min-width: 768px) and (max-width: 1023px) and (orientation: landscape) {
+  .hero {
+    height: 100vh;
+    padding: var(--spacing-2xl) 0;
+  }
+  
+  .hero-content {
+    gap: var(--spacing-3xl);
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .coffee-steam-container {
+    height: 300px;
+  }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Optimize for retina displays */
+  .logo-icon,
+  .process-svg {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Print Styles */
+@media print {
+  * {
+    color: black !important;
+    background: white !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  
+  .navbar,
+  .hero-actions,
+  .scroll-indicator,
+  .footer {
+    display: none;
+  }
+  
+  .hero {
+    height: auto;
+    page-break-inside: avoid;
+  }
+  
+  .section-padding {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+  
+  .menu-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Reduced Motion Responsive */
+@media (prefers-reduced-motion: reduce) {
+  .hero-content {
+    animation: none;
+  }
+  
+  .parallax-container {
+    perspective: none;
+  }
+  
+  .parallax-layer {
+    transform: none !important;
+  }
+  
+  .coffee-cup-3d {
+    animation: none;
+  }
+  
+  .steam-particle {
+    animation: none;
+  }
+  
+  .menu-preview-item:hover {
+    transform: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  :root {
+    --color-primary: #000;
+    --color-secondary: #000;
+    --color-background: #fff;
+    --color-text: #000;
+    --color-text-light: #000;
+  }
+  
+  .btn-primary,
+  .btn-secondary,
+  .btn-outline {
+    border: 2px solid #000;
+    color: #000;
+    background: #fff;
+  }
+  
+  .menu-preview-item {
+    border: 2px solid #000;
+  }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .btn {
+    padding: var(--spacing-lg) var(--spacing-xl);
+    min-height: 44px; /* Touch target size */
+  }
+  
+  .nav-link {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .menu-preview-item:hover {
+    transform: none; /* Disable hover effects on touch devices */
+  }
+  
+  .item-overlay {
+    opacity: 1; /* Always show quick view on touch devices */
+  }
+  
+  .social-link {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* Landscape Phone Specific */
+@media (max-width: 896px) and (orientation: landscape) and (max-height: 414px) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: var(--spacing-3xl) 0;
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-2xl);
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .coffee-steam-container {
+    height: 250px;
+  }
+  
+  .stats-section {
+    padding: var(--spacing-2xl) 0;
+  }
+  
+  .section-padding {
+    padding: var(--spacing-2xl) 0;
+  }
+}
+
+/* Ultra-wide Screens */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1400px;
+  }
+  
+  .hero-content {
+    gap: var(--spacing-5xl);
+  }
+  
+  .menu-preview-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-4xl);
+  }
+}
+
+/* Accessibility - Focus Management */
+@media (any-hover: hover) {
+  .btn:focus-visible,
+  .nav-link:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Dark Mode Support (System Preference) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #1a1a1a;
+    --color-background-dark: #000;
+    --color-background-alt: #2d2d2d;
+    --color-text: #f5f5dc;
+    --color-text-light: #cccccc;
+    --color-text-inverse: #1a1a1a;
+  }
+  
+  .navbar {
+    background: rgba(26, 26, 26, 0.95);
+  }
+  
+  .menu-preview-item {
+    background: #2d2d2d;
+    color: var(--color-text);
+  }
+  
+  .modal-content {
+    background: #2d2d2d;
+    color: var(--color-text);
+  }
+}
+
+/* Performance Optimizations for Mobile */
+@media (max-width: 768px) {
+  .parallax-container {
+    transform: none;
+    perspective: none;
+  }
+  
+  .parallax-layer {
+    position: relative;
+    transform: none !important;
+  }
+  
+  .coffee-cup-3d {
+    transform: none;
+    animation: none;
+  }
+  
+  .advanced-hover:hover::before,
+  .reveal-mask::after,
+  .liquid-fill::before {
+    display: none; /* Disable complex animations on mobile */
+  }
+}
+
+/* Container Queries (Modern Browser Support) */
+@container (min-width: 600px) {
+  .menu-preview-item {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: var(--spacing-lg);
+  }
+  
+  .item-image-container {
+    height: auto;
+    min-height: 150px;
+  }
+}
+
+/* Foldable/Dual Screen Support */
+@media (spanning: single-fold-vertical) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
+  }
+}
+
+@media (spanning: single-fold-horizontal) {
+  .hero {
+    height: 50vh;
+  }
+  
+  .stats-section {
+    height: 50vh;
+    display: flex;
+    align-items: center;
+  }
+}

@@ -1,0 +1,549 @@
+/* ===============================
+   CAFE SHOWCASE - ANIMATIONS
+   =============================== */
+
+/* Animation Classes for JavaScript Integration */
+.animate-fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-fade-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-fade-up-delay {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+  transition-delay: 0.2s;
+}
+
+.animate-fade-up-delay.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-fade-up-delay-2 {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+  transition-delay: 0.4s;
+}
+
+.animate-fade-up-delay-2.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-fade-up-delay-3 {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+  transition-delay: 0.6s;
+}
+
+.animate-fade-up-delay-3.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-scale-up {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.6s ease-out;
+}
+
+.animate-scale-up.in-view {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.animate-slide-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-slide-left.in-view {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.animate-slide-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-slide-right.in-view {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.animate-bounce {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* Counter Animation */
+.animate-counter {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.animate-counter.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Coffee Beans Background Animation */
+.coffee-beans-animation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.coffee-beans-animation::before,
+.coffee-beans-animation::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 12px;
+  background: var(--color-secondary);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  opacity: 0.1;
+}
+
+.coffee-beans-animation::before {
+  top: 20%;
+  left: 10%;
+  animation: floatBeans 8s ease-in-out infinite;
+}
+
+.coffee-beans-animation::after {
+  top: 60%;
+  right: 15%;
+  animation: floatBeans 10s ease-in-out infinite reverse;
+}
+
+/* Floating Coffee Beans */
+@keyframes floatBeans {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-20px) rotate(120deg);
+  }
+  66% {
+    transform: translateY(10px) rotate(240deg);
+  }
+}
+
+/* Parallax Effects */
+.parallax-element {
+  will-change: transform;
+}
+
+/* Scroll-triggered animations */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger animations for lists */
+.stagger-animation > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease-out;
+}
+
+.stagger-animation.in-view > *:nth-child(1) { transition-delay: 0.1s; }
+.stagger-animation.in-view > *:nth-child(2) { transition-delay: 0.2s; }
+.stagger-animation.in-view > *:nth-child(3) { transition-delay: 0.3s; }
+.stagger-animation.in-view > *:nth-child(4) { transition-delay: 0.4s; }
+.stagger-animation.in-view > *:nth-child(5) { transition-delay: 0.5s; }
+.stagger-animation.in-view > *:nth-child(6) { transition-delay: 0.6s; }
+
+.stagger-animation.in-view > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Loading animations */
+.loading-skeleton {
+  background: linear-gradient(90deg, 
+    var(--color-background) 25%, 
+    var(--color-background-alt) 50%, 
+    var(--color-background) 75%);
+  background-size: 200% 100%;
+  animation: loadingShimmer 1.5s ease-in-out infinite;
+}
+
+@keyframes loadingShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Button loading state */
+.btn.loading {
+  pointer-events: none;
+  position: relative;
+  color: transparent !important;
+}
+
+.btn.loading::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: btnSpinner 0.6s linear infinite;
+}
+
+@keyframes btnSpinner {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Hover effects for menu items */
+.menu-item-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-item-hover::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(212, 118, 74, 0.1), 
+    transparent);
+  transition: left 0.6s;
+}
+
+.menu-item-hover:hover::before {
+  left: 100%;
+}
+
+/* 3D Card Effects */
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease-out;
+}
+
+.card-3d:hover {
+  transform: perspective(1000px) rotateX(5deg) rotateY(10deg) translateY(-10px);
+}
+
+/* Glowing effects */
+.glow-on-hover {
+  position: relative;
+  transition: all 0.3s ease-out;
+}
+
+.glow-on-hover:hover {
+  box-shadow: 0 0 20px rgba(212, 118, 74, 0.3);
+}
+
+/* Typing animation for text */
+.typing-animation {
+  overflow: hidden;
+  border-right: 2px solid var(--color-primary);
+  white-space: nowrap;
+  animation: typing 3s steps(40) 1s forwards, 
+             blinkCursor 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { 
+    width: 0; 
+  }
+  to { 
+    width: 100%; 
+    border-right: none;
+  }
+}
+
+@keyframes blinkCursor {
+  from, to { 
+    border-color: transparent; 
+  }
+  50% { 
+    border-color: var(--color-primary); 
+  }
+}
+
+/* Morphing SVG animations */
+.svg-morph {
+  transition: all 0.5s ease-in-out;
+}
+
+/* Number counter animation */
+.counter-animate {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Liquid fill effect */
+.liquid-fill {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-background-alt);
+}
+
+.liquid-fill::before {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--color-primary);
+  transition: top 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: -1;
+}
+
+.liquid-fill:hover::before {
+  top: 0;
+}
+
+.liquid-fill:hover {
+  color: white;
+}
+
+/* Page transition effects */
+.page-transition-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease-out;
+}
+
+.page-transition-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-transition-exit-active {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.3s ease-out;
+}
+
+/* Magnetic effect for buttons */
+.magnetic-effect {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reveal animations */
+.reveal-mask {
+  position: relative;
+  overflow: hidden;
+}
+
+.reveal-mask::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--color-primary);
+  transform: translateX(-100%);
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-mask.in-view::after {
+  transform: translateX(100%);
+}
+
+/* Floating elements */
+.float-animation {
+  animation: floatingGentle 3s ease-in-out infinite;
+}
+
+@keyframes floatingGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Pulse effect */
+.pulse-effect {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(212, 118, 74, 0.4);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(212, 118, 74, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(212, 118, 74, 0);
+  }
+}
+
+/* Text highlight animation */
+.text-highlight {
+  position: relative;
+  display: inline-block;
+}
+
+.text-highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-primary);
+  transition: width 0.6s ease-out;
+}
+
+.text-highlight.in-view::after {
+  width: 100%;
+}
+
+/* Advanced hover effects */
+.advanced-hover {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease-out;
+}
+
+.advanced-hover::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(212, 118, 74, 0.1);
+  border-radius: 50%;
+  transition: all 0.6s ease-out;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+}
+
+.advanced-hover:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .parallax-container {
+    perspective: none;
+  }
+  
+  .parallax-layer {
+    transform: none !important;
+  }
+  
+  .coffee-cup-3d,
+  .steam-particle,
+  .scroll-arrow {
+    animation: none !important;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .animate-fade-up,
+  .animate-scale-up,
+  .animate-slide-left,
+  .animate-slide-right {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* GSAP-specific classes for enhanced animations */
+.gsap-fade-in {
+  opacity: 0;
+}
+
+.gsap-slide-up {
+  transform: translateY(50px);
+}
+
+.gsap-scale {
+  transform: scale(0.8);
+}
+
+.gsap-rotate {
+  transform: rotate(-10deg);
+}
+
+/* ScrollTrigger animation classes */
+.st-fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.st-slide-left {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+.st-slide-right {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+.st-scale-in {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.st-stagger > * {
+  opacity: 0;
+  transform: translateY(20px);
+}

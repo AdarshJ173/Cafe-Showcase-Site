@@ -1,0 +1,33 @@
+<template id="product-card-template">
+  <article class="menu-item-card card-3d menu-item-hover" data-id="{{id}}">
+    <button class="favorite-btn" data-fav-id="{{id}}" aria-label="Add to favorites">
+      <span class="favorite-icon" aria-hidden="true">❤</span>
+    </button>
+    {{#badge}}
+    <span class="item-badge {{badge}}">{{badge}}</span>
+    {{/badge}}
+    <div class="menu-item-image">
+      <img src="{{image}}" alt="{{name}}" loading="lazy" />
+      <div class="item-quick-actions">
+        <button class="quick-action-btn" data-quick-view="{{id}}">Quick View</button>
+      </div>
+    </div>
+    <div class="menu-item-content">
+      <div class="item-category">{{category}}</div>
+      <h3 class="item-title">{{name}}</h3>
+      <p class="item-description">{{description}}</p>
+      <div class="item-details">
+        {{#caffeine}}
+        <span class="detail-chip caffeine">{{caffeine}} caffeine</span>
+        {{/caffeine}}
+        <span class="detail-chip prep-time">Customizable</span>
+      </div>
+      <div class="dietary-badges">{{dietaryBadges}}</div>
+      <div class="item-footer">
+        <div class="item-rating">{{ratingStars}} <span class="rating-count">({{reviews}})</span></div>
+        <div class="item-price">${{price}}</div>
+      </div>
+    </div>
+  </article>
+</template>
+
